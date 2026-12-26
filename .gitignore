@@ -1,0 +1,28 @@
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Databases & Persistent Data
+*.db
+*.db-wal
+*.db-shm
+uploads/
+chroma_db/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

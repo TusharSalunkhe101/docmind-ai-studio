@@ -1,0 +1,20 @@
+[server]
+enableXsrfProtection = true
+enableCORS = true
+maxUploadSize = 10
+headless = true
+
+[client]
+showErrorDetails = false
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "dark"
+primaryColor = "#F2C14E"
+backgroundColor = "#22272C"
+secondaryBackgroundColor = "#2E343B"
+textColor = "#F3F5F7"
+font = "sans serif"
